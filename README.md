@@ -161,7 +161,7 @@ Styles: every element below accepts `<element>-class` and `<element>-style` (a C
 
 | Element | State variants |
 |---|---|
-| `save-button` | `save-button-disabled-class`, `save-buttons-disabled-style` |
+| `save-button` | `save-button-disabled-class`, `save-button-disabled-style` |
 | `draw-type-button`, `text-type-button`, `upload-type-button` | `-active-class`, `-active-style` |
 | `undo-button`, `clear-button`, `text-input`, `canvas`, `type-buttons-container`, `control-buttons-container` | |
 

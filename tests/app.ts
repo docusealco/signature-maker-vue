@@ -21,7 +21,7 @@ const App = defineComponent({
 					saveButtonText: label.value,
 					saveButtonClass: 'btn',
 					saveButtonDisabledClass: 'btn-disabled',
-					saveButtonsDisabledStyle: 'opacity: 0.5;',
+					saveButtonDisabledStyle: 'opacity: 0.5;',
 					modelValue: model.value,
 					'onUpdate:modelValue': (value: string | null) => (model.value = value),
 					onSave: (detail: SignatureDetail) => events.push({ type: 'save', base64: detail.base64 }),

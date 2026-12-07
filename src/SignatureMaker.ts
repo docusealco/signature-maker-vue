@@ -7,9 +7,7 @@ export type { SignatureDetail, SignatureMakerElement }
 const optionalString = { type: String as PropType<string>, required: false, default: undefined } as const
 const optionalBoolean = { type: Boolean as PropType<boolean>, required: false, default: undefined } as const
 
-const ATTRIBUTE_OVERRIDES: Record<string, string> = { saveButtonsDisabledStyle: 'data-save-button-disabled-style' }
-
-const toAttributeName = (prop: string) => ATTRIBUTE_OVERRIDES[prop] || `data-${prop.replace(/[A-Z]/g, (char) => `-${char.toLowerCase()}`)}`
+const toAttributeName = (prop: string) => `data-${prop.replace(/[A-Z]/g, (char) => `-${char.toLowerCase()}`)}`
 
 export const SignatureMaker = defineComponent({
 	name: 'SignatureMaker',
@@ -28,7 +26,7 @@ export const SignatureMaker = defineComponent({
 		saveButtonClass: optionalString,
 		saveButtonStyle: optionalString,
 		saveButtonDisabledClass: optionalString,
-		saveButtonsDisabledStyle: optionalString,
+		saveButtonDisabledStyle: optionalString,
 		undoButtonText: optionalString,
 		undoButtonClass: optionalString,
 		undoButtonStyle: optionalString,
